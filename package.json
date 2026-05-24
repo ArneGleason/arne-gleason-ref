@@ -1,0 +1,15 @@
+{
+  "name": "arne-gleason-ref",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Placeholder-only static scaffold for a quiet canonical public reference site.",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build-site.mjs",
+    "check": "npm run build && sh scripts/check-no-private-info.sh && node scripts/check-links.mjs && node scripts/check-structured-data.mjs && node scripts/check-private-files.mjs",
+    "serve": "node scripts/serve-dist.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

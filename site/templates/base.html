@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{title}}</title>
+    <meta name="description" content="{{description}}">
+    <link rel="canonical" href="{{canonicalUrl}}">
+    <link rel="stylesheet" href="{{stylesheetHref}}">
+    <script type="application/ld+json">
+{{jsonld}}
+    </script>
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="site-header">
+        <div class="header-inner">
+          <a class="site-title" href="{{homeHref}}">Arne Gleason / canonical public reference</a>
+          <nav aria-label="Primary">
+            <ul class="nav-list">
+{{navigation}}
+            </ul>
+          </nav>
+        </div>
+      </header>
+      <div class="content-shell">
+{{page}}
+      </div>
+      <footer class="site-footer">
+        This site verifies only the information explicitly included here.
+      </footer>
+    </div>
+  </body>
+</html>

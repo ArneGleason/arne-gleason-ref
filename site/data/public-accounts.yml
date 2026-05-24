@@ -1,0 +1,21 @@
+accounts:
+  - platform: "GitHub"
+    handle: "ArneGleason"
+    url: "https://github.com/ArneGleason"
+    confidence: "high"
+    source_basis: "public search result reviewed and approved by Arne"
+    description: "Public code and project repositories."
+
+  - platform: "SoundCloud"
+    handle: "arnegleason"
+    url: "https://soundcloud.com/arnegleason"
+    confidence: "high"
+    source_basis: "public search result reviewed and approved by Arne"
+    description: "Public music account."
+
+  - platform: "LinkedIn"
+    name: "Arne Gleason"
+    url: "https://ca.linkedin.com/in/arne-gleason-509111"
+    confidence: "medium-high"
+    source_basis: "public search result reviewed and approved by Arne"
+    description: "Public professional profile."

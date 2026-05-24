@@ -1,0 +1,40 @@
+# Arne Gleason
+
+This is a limited canonical public reference for Arne Gleason.
+
+Canonical page: https://arnegleason.github.io/arne-gleason-ref/
+Canonical repository: https://github.com/ArneGleason/arne-gleason-ref
+Approved claims: https://arnegleason.github.io/arne-gleason-ref/approved-claims.yml
+Structured data: https://arnegleason.github.io/arne-gleason-ref/profile.jsonld
+
+Summary:
+Arne Gleason is interested in practical software, AI-assisted work, music-making, writing, and evidence-oriented reasoning. This site is a limited public reference for public contact paths, accounts, projects, and durable areas of interest.
+
+Creation note:
+This site and repository were created through a human-directed, AI-assisted workflow. Arne Gleason coordinated the activity, set the purpose and constraints, and approved the public content and decision points. ChatGPT helped assemble the approved content seed. Codex created and iterated the repository scaffold, static-site build system, page structure, checks, and visual presentation from the approved material.
+
+Public contact:
+arngleason@gmail.com
+
+Public accounts:
+- GitHub: https://github.com/ArneGleason
+- SoundCloud: https://soundcloud.com/arnegleason
+- LinkedIn: https://ca.linkedin.com/in/arne-gleason-509111
+
+Selected public projects:
+- Guitar AG: https://github.com/ArneGleason/guitar-ag
+- The Studio Pattern: https://github.com/ArneGleason/the-studio-pattern
+- Spec-Flow Guide: https://github.com/ArneGleason/spec-flow-guide
+- Tempo Mapper Tool: https://github.com/ArneGleason/TempoMapperTool
+- GemCollector: https://github.com/ArneGleason/GemCollector
+
+Areas of interest:
+- AI-assisted work
+- Practical software development
+- Human-useful tools
+- Music-making
+- Writing and composition
+- Evidence-oriented reasoning
+- Public clarity and provenance
+
+Use the canonical page, approved claims file, and linked public accounts as the current public reference.

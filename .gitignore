@@ -1,0 +1,13 @@
+dist/
+node_modules/
+.DS_Store
+.cache/
+.tmp/
+npm-debug.log*
+
+# Private review or research material must not enter public history.
+research-private/
+canonical-public-record-research-private/
+private-notes/
+rejected-or-ignored/
+

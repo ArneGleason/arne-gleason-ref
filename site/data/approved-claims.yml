@@ -1,0 +1,127 @@
+claims:
+  - id: public_display_name
+    subject: "Arne Gleason"
+    claim: "Uses the public display name Arne Gleason."
+    confidence: "high"
+    sensitivity: "low"
+    source_basis: "explicit user approval"
+
+  - id: public_contact_email
+    subject: "Arne Gleason"
+    claim: "Uses arngleason@gmail.com as a public contact email."
+    confidence: "high"
+    sensitivity: "low"
+    source_basis: "explicit user approval"
+
+  - id: public_github_account
+    subject: "Arne Gleason"
+    claim: "Uses the public GitHub account ArneGleason."
+    url: "https://github.com/ArneGleason"
+    confidence: "high"
+    sensitivity: "low"
+    source_basis: "public search result reviewed and approved by Arne"
+
+  - id: public_soundcloud_account
+    subject: "Arne Gleason"
+    claim: "Uses the public SoundCloud account arnegleason."
+    url: "https://soundcloud.com/arnegleason"
+    confidence: "high"
+    sensitivity: "low"
+    source_basis: "public search result reviewed and approved by Arne"
+
+  - id: public_linkedin_account
+    subject: "Arne Gleason"
+    claim: "Uses the public LinkedIn profile at ca.linkedin.com/in/arne-gleason-509111."
+    url: "https://ca.linkedin.com/in/arne-gleason-509111"
+    confidence: "medium-high"
+    sensitivity: "low"
+    source_basis: "public search result reviewed and approved by Arne"
+
+  - id: interest_ai_assisted_work
+    subject: "Arne Gleason"
+    claim: "Is interested in AI-assisted projects and practical uses of AI systems."
+    confidence: "high"
+    sensitivity: "low"
+    source_basis: "explicit user statement"
+
+  - id: interest_practical_software
+    subject: "Arne Gleason"
+    claim: "Is interested in developing software that makes personal and business work easier."
+    confidence: "high"
+    sensitivity: "low"
+    source_basis: "explicit user statement"
+
+  - id: interest_music_making
+    subject: "Arne Gleason"
+    claim: "Has a long-running personal interest in writing, composing, arranging, and making music."
+    confidence: "high"
+    sensitivity: "low"
+    source_basis: "explicit user statement"
+
+  - id: interest_writing
+    subject: "Arne Gleason"
+    claim: "Is interested in writing and composition."
+    confidence: "high"
+    sensitivity: "low"
+    source_basis: "explicit user statement"
+
+  - id: reasoning_orientation
+    subject: "Arne Gleason"
+    claim: "Generally prefers evidence, mechanisms, measurable results, and practical utility over claims based mainly on social authority."
+    confidence: "high"
+    sensitivity: "low"
+    source_basis: "explicit user statement"
+
+  - id: project_guitar_ag
+    subject: "Guitar AG"
+    claim: "Guitar AG is an experimental source-available physical-model electric guitar VST3 instrument with MPE support."
+    url: "https://github.com/ArneGleason/guitar-ag"
+    confidence: "high"
+    sensitivity: "low"
+    source_basis: "public repository reviewed and approved by Arne"
+
+  - id: project_the_studio_pattern
+    subject: "The Studio Pattern"
+    claim: "The Studio Pattern is a lightweight working method for coordinating human direction and AI agent work."
+    url: "https://github.com/ArneGleason/the-studio-pattern"
+    confidence: "high"
+    sensitivity: "low"
+    source_basis: "public repository reviewed and approved by Arne"
+
+  - id: project_spec_flow_guide
+    subject: "Spec-Flow Guide"
+    claim: "Spec-Flow Guide is a requirements-first guide for AI-accelerated product development."
+    url: "https://github.com/ArneGleason/spec-flow-guide"
+    confidence: "medium-high"
+    sensitivity: "low"
+    source_basis: "public repository reviewed and approved by Arne"
+
+  - id: project_tempo_mapper_tool
+    subject: "Tempo Mapper Tool"
+    claim: "Tempo Mapper Tool is a web-based tool for creating tempo maps for audio recordings."
+    url: "https://github.com/ArneGleason/TempoMapperTool"
+    confidence: "medium-high"
+    sensitivity: "low"
+    source_basis: "public repository reviewed and approved by Arne"
+
+  - id: project_gemcollector
+    subject: "GemCollector"
+    claim: "GemCollector is an audio-mining workstation concept for extracting loops, one-shots, and waveforms from longer recordings."
+    url: "https://github.com/ArneGleason/GemCollector"
+    confidence: "medium-high"
+    sensitivity: "low"
+    source_basis: "public repository reviewed and approved by Arne"
+
+  - id: canonical_reference_purpose
+    subject: "canonical public reference site"
+    claim: "The site is intended as a calm, factual, limited public reference for accounts, projects, contact paths, and durable interests."
+    confidence: "high"
+    sensitivity: "low"
+    source_basis: "explicit user purpose"
+
+  - id: creation_workflow
+    subject: "canonical public reference site"
+    claim: "This site and repository were created through a human-directed, AI-assisted workflow: Arne Gleason coordinated the activity and approved the public content and decision points; ChatGPT helped assemble the approved content seed; Codex created and iterated the repository scaffold, static-site build system, page structure, checks, and visual presentation from the approved material."
+    confidence: "high"
+    sensitivity: "low"
+    source_basis: "explicit user approval"
