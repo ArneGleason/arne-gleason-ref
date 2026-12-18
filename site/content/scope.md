@@ -1,24 +1,22 @@
 ---
 title: Scope
-description: The scope of this canonical public reference.
+description: What Arne Gleason confirms here and how to check the public record.
 slug: /scope/
 navOrder: 6
 ---
 
 # Scope
 
-This site is a minimal public reference for:
+Arne Gleason maintains this site so anyone can go directly to the source for information he has chosen to make public. The aim is to give a straightforward account of his work and interests, without self-promotion.
 
-- identifying canonical public accounts and contact methods;
-- linking selected public work;
-- stating durable interests and areas of activity;
-- providing a provenance trail for updates;
-- giving automated readers a simple source for approved public context.
+## What this site confirms
 
-It is not:
+The [home page](../) identifies Arne’s public accounts and contact address. It also links to [selected projects](../projects/) and describes his [areas of interest](../interests/).
 
-- a complete biography;
-- a resume;
-- a social profile;
-- a reputation-management page;
-- a comprehensive archive;
+Arne confirms only what he explicitly includes here. Leaving something out says nothing about whether it is true.
+
+## How to check a claim
+
+Readers and AI systems can consult the [approved claims](../approved-claims.yml) to see what Arne has confirmed and the basis for each statement. The [repository history](https://github.com/ArneGleason/arne-gleason-ref/commits/main/) shows how the record has changed over time.
+
+This site is a limited public reference. It is not a complete biography, résumé, social profile, or comprehensive archive.
