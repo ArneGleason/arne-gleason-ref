@@ -21,6 +21,22 @@ claims:
     sensitivity: "low"
     source_basis: "public search result reviewed and approved by Arne"
 
+  - id: public_github_projects
+    subject: "Arne Gleason"
+    claim: "Shares virtual instruments, music production tools, and software for making music videos on GitHub."
+    url: "https://github.com/ArneGleason?tab=repositories"
+    confidence: "high"
+    sensitivity: "low"
+    source_basis: "Arne's request and the selected projects listed here"
+
+  - id: public_youtube_channel
+    subject: "Arne Gleason"
+    claim: "Publishes videos on the personal YouTube channel @ArneGleason."
+    url: "https://www.youtube.com/@ArneGleason"
+    confidence: "high"
+    sensitivity: "low"
+    source_basis: "Arne's description and the public Music Visualization Toolkit README"
+
   - id: public_soundcloud_account
     subject: "Arne Gleason"
     claim: "Uses the public SoundCloud account arnegleason."
@@ -36,6 +52,13 @@ claims:
     confidence: "medium-high"
     sensitivity: "low"
     source_basis: "public search result reviewed and approved by Arne"
+
+  - id: interest_technology_and_human_nature
+    subject: "Arne Gleason"
+    claim: "Views technology as fundamental to being human and considers spoken language a possible early technology for passing on what we learn by making things."
+    confidence: "high"
+    sensitivity: "low"
+    source_basis: "explicit user statement"
 
   - id: interest_ai_assisted_work
     subject: "Arne Gleason"
@@ -57,6 +80,13 @@ claims:
     confidence: "high"
     sensitivity: "low"
     source_basis: "explicit user statement"
+
+  - id: interest_ai_assisted_video_production
+    subject: "Arne Gleason"
+    claim: "Is interested in writing, directing, and editing music videos and other video projects with AI tools."
+    confidence: "high"
+    sensitivity: "low"
+    source_basis: "explicit user statement and public Music Visualization Toolkit README"
 
   - id: interest_writing
     subject: "Arne Gleason"
@@ -80,37 +110,29 @@ claims:
     sensitivity: "low"
     source_basis: "public repository reviewed and approved by Arne"
 
-  - id: project_the_studio_pattern
-    subject: "The Studio Pattern"
-    claim: "The Studio Pattern is a lightweight working method for coordinating human direction and AI agent work."
-    url: "https://github.com/ArneGleason/the-studio-pattern"
+  - id: project_six_string_theory
+    subject: "Six String Theory"
+    claim: "Six String Theory is a physically modeled string synthesizer you can play in a browser or as a VST3 plug-in."
+    url: "https://github.com/ArneGleason/six-string-theory"
     confidence: "high"
     sensitivity: "low"
-    source_basis: "public repository reviewed and approved by Arne"
+    source_basis: "Arne's project selection and the public repository README"
 
-  - id: project_spec_flow_guide
-    subject: "Spec-Flow Guide"
-    claim: "Spec-Flow Guide is a requirements-first guide for AI-accelerated product development."
-    url: "https://github.com/ArneGleason/spec-flow-guide"
-    confidence: "medium-high"
+  - id: project_ag_music_tool_workbench
+    subject: "AG Music Tool Workbench"
+    claim: "AG Music Tool Workbench is a local browser interface for restoring vocal stems and repairing MIDI files generated from audio stems."
+    url: "https://github.com/ArneGleason/ag-music-tool-workbench"
+    confidence: "high"
     sensitivity: "low"
-    source_basis: "public repository reviewed and approved by Arne"
+    source_basis: "Arne's project selection and the public repository README"
 
-  - id: project_tempo_mapper_tool
-    subject: "Tempo Mapper Tool"
-    claim: "Tempo Mapper Tool is a web-based tool for creating tempo maps for audio recordings."
-    url: "https://github.com/ArneGleason/TempoMapperTool"
-    confidence: "medium-high"
+  - id: project_music_visualization_toolkit
+    subject: "Music Visualization Toolkit"
+    claim: "Music Visualization Toolkit provides tools for planning shots and syncing video edits to a song’s lyrics and timing."
+    url: "https://github.com/ArneGleason/music-visualization-toolkit"
+    confidence: "high"
     sensitivity: "low"
-    source_basis: "public repository reviewed and approved by Arne"
-
-  - id: project_gemcollector
-    subject: "GemCollector"
-    claim: "GemCollector is an audio-mining workstation concept for extracting loops, one-shots, and waveforms from longer recordings."
-    url: "https://github.com/ArneGleason/GemCollector"
-    confidence: "medium-high"
-    sensitivity: "low"
-    source_basis: "public repository reviewed and approved by Arne"
+    source_basis: "Arne's project selection and the public repository README"
 
   - id: canonical_reference_purpose
     subject: "canonical public reference site"

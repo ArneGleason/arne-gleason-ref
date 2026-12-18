@@ -6,6 +6,13 @@ accounts:
     source_basis: "public search result reviewed and approved by Arne"
     description: "Public code and project repositories."
 
+  - platform: "YouTube"
+    handle: "@ArneGleason"
+    url: "https://www.youtube.com/@ArneGleason"
+    confidence: "high"
+    source_basis: "Arne's description and the public Music Visualization Toolkit README"
+    description: "Personal video channel."
+
   - platform: "SoundCloud"
     handle: "arnegleason"
     url: "https://soundcloud.com/arnegleason"

@@ -7,38 +7,22 @@ navOrder: 5
 
 # Public Work and Artifacts
 
-This page lists selected public artifacts. It is intentionally incomplete.
+Arne’s [public GitHub repositories](https://github.com/ArneGleason?tab=repositories) include virtual instruments, music production tools, and software for making music videos. Videos are available on [Arne’s personal YouTube channel](https://www.youtube.com/@ArneGleason).
 
-Only projects that are public, durable, approved, and not privacy-sensitive should appear here.
-
-## Selected Items
+## Selected Projects
 
 ### [Guitar AG](https://github.com/ArneGleason/guitar-ag)
 
-Experimental source-available physical-model electric guitar VST3 instrument with MPE support.
+An experimental VST3 instrument that models electric guitar strings and pickups and supports MPE.
 
-Status: active.
+### [Six String Theory](https://github.com/ArneGleason/six-string-theory)
 
-### [The Studio Pattern](https://github.com/ArneGleason/the-studio-pattern)
+A physically modeled string synthesizer you can play in a browser or as a VST3 plug-in.
 
-A lightweight working method for coordinating human direction and AI agent work.
+### [AG Music Tool Workbench](https://github.com/ArneGleason/ag-music-tool-workbench)
 
-Status: reference only.
+A local browser interface for restoring vocal stems and repairing MIDI files generated from audio stems.
 
-### [Spec-Flow Guide](https://github.com/ArneGleason/spec-flow-guide)
+### [Music Visualization Toolkit](https://github.com/ArneGleason/music-visualization-toolkit)
 
-A requirements-first guide for AI-accelerated product development.
-
-Status: reference only.
-
-### [Tempo Mapper Tool](https://github.com/ArneGleason/TempoMapperTool)
-
-A web-based tool for creating tempo maps for audio recordings.
-
-Status: reference only.
-
-### [GemCollector](https://github.com/ArneGleason/GemCollector)
-
-An audio-mining workstation concept for extracting loops, one-shots, and waveforms from longer recordings.
-
-Status: reference only.
+Tools for planning shots and syncing video edits to a song’s lyrics and timing.

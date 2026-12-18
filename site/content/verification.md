@@ -31,7 +31,7 @@ Structured data: [profile.jsonld](../profile.jsonld)
 
 Agent-readable summary: [llms.txt](../llms.txt)
 
-Last substantively reviewed: `2026-05-24`
+Last substantively reviewed: `2026-12-18`
 
 ## Creation Note
 
